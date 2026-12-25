@@ -20,9 +20,11 @@ Good launch films sound expensive because the effects touch the picture and the 
 5. Put each one on the same finished picture and number the files. The picture is copied and not rendered again, so each version takes seconds.
 6. Let the person choose. Say which one you would take, and why.
 
-### Let a model listen
+### Listen before they do
 
-You need a service with a model that takes audio, for example Gemini, and a key. **The sound is sent to that service, so ask the person first**, and take the key through a private field or a file, never in the chat.
+**If you can hear audio, do this yourself**, with no other service and no key. Listen to the reference first, then to each song, then to the finished mix. Listen for the style, the quality, bad cuts, the ending, and whether the music or the effects are too loud. To be sure that you really hear it, name the speed of a song and compare it with `find_beat.py`.
+
+**If you cannot hear**, let another model listen. You need a service with a model that takes audio, for example Gemini, and a key. **The sound is sent to that service, so ask the person first**, and take the key through a private field or a file, never in the chat.
 
 ```sh
 uv run scripts/listen.py --url https://SERVICE/v1 --model MODEL --key-file key.txt rank reference.mp4 songs/*.mp3
@@ -74,7 +76,7 @@ uv run scripts/add_music.py film-effects.mp4 fitted.wav film-song.mp4 --beat-in 
 - `--soft 8.5` keeps the song under the turn, quiet and muffled as if from the next room, and it opens up with the beat. Try it when silence there feels empty. Then leave out `--hush`.
 - `--goes-on` is for a song that fades out or continues after the hit you chose.
 - The last hit rings out in a small room. Start `--fade` about a second after it, so that you do not cut the ring.
-- Listen to the place of the cut that it prints, or let a model listen.
+- Listen to the place of the cut that it prints, or let a model that can hear do it.
 
 ### Change the pace
 

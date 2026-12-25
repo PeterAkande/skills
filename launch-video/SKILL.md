@@ -16,7 +16,7 @@ You make the film and the person directs it. They judge with their eyes and ears
 5. **Do not compose the music.** Synthesised beds sound cheap. Finish the film with effects only, then offer real songs.
 6. **Lock what is approved.** After "I love this part", that part must stay the same, frame for frame and sound for sound.
 7. **Pace it for a stranger.** You and the person know every word by heart, so a scene that is too fast looks fine to both of you. Count the reading time (see section 4), then show the film to someone new.
-8. **Say what you cannot check.** Unless you can really hear audio, say that you measured it, and name the seconds they should listen to. A model that can hear is a better check: see section 6.
+8. **Say what you cannot check.** Unless you can really hear audio, say that you measured it, and name the seconds they should listen to. If you can hear, listen to every version before you show it.
 
 ## 1. Brief
 
@@ -100,7 +100,10 @@ How much a film stands still does not say if it is good. Loved launch films meas
 
 Read [references/sound.md](references/sound.md) before you make any sound. In short: effects first, then real songs on the same finished picture, and the person picks.
 
-**If you cannot hear, do not choose songs by their title and speed.** Offer to let a model that can hear do the first round, with [scripts/listen.py](scripts/listen.py). It compares many songs with the music of the reference, so the person hears only the best three or four. They still make the final choice.
+**Do not choose songs by their title and speed.** Compare many songs with the music of the reference, so the person hears only the best three or four. They still make the final choice.
+
+- **If you can hear audio, listen yourself.** You need no other model and no key.
+- **If you cannot,** offer to let a model that can hear do it, with [scripts/listen.py](scripts/listen.py).
 
 ## 7. Check, then show
 
