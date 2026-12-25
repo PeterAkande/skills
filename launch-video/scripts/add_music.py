@@ -31,6 +31,7 @@ parser.add_argument("--hush", type=float, nargs=2, metavar=("FROM", "TO"), help=
 parser.add_argument("--lead", type=float, default=0.03, help="after a hush, bring the song back over this many seconds before the beat")
 parser.add_argument("--fade", type=float, nargs=2, metavar=("FROM", "TO"), help="fade the song out, by default over the last 3 seconds")
 parser.add_argument("--under", type=float, default=5, help="how far the song sits under the effects, in LU")
+parser.add_argument("--louder", type=float, default=0, help="raise the finished sound by this many dB, for phones; peaks are held")
 use = parser.parse_args()
 if use.output.resolve() == use.film.resolve():
     parser.error("OUTPUT must be a new file")
@@ -92,7 +93,7 @@ for i in range(1, len(hit)):
 dip = uniform_filter1d(10 ** (-5 * np.clip((hit - 0.08) / 0.5, 0, 1) / 20), 12)
 music *= np.interp(np.arange(len(music)), np.arange(len(dip)) * step, dip)[:, None]
 
-mix = effects + music
+mix = (effects + music) * 10 ** (use.louder / 20)
 limit = np.minimum(1, PEAK / np.maximum(np.abs(mix).max(1), 1e-9))
 mix *= uniform_filter1d(minimum_filter1d(limit, 577), 289)[:, None]
 

@@ -24,7 +24,7 @@ npx skills update
 
 | Skill | What it does | Needs |
 | --- | --- | --- |
-| [launch-video](launch-video/SKILL.md) | Makes a short product launch video with your real product on screen, sound effects and a licensed song | [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org) |
+| [launch-video](launch-video/SKILL.md) | Makes a short product launch video with your real product on screen, sound effects and a licensed song, and a phone version for Reels and TikTok | [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org) |
 
 ## Work on these skills
 
